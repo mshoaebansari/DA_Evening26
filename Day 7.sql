@@ -1,0 +1,66 @@
+  -- Day 5 
+--   SHOW DATABASES;
+-- USE students_management;
+-- SHOW TABLEs;
+-- CREATE TABLE student_management (
+--     student_name VARCHAR(50),
+--     city VARCHAR(50),
+--     age INT,
+--     gender VARCHAR(10),
+--     fees INT,
+--     Admission_date VARCHAR(20),
+--     percent INT
+-- );
+
+-- INSERT INTO student_management(student_name,city,age,gender,fees,Admission_date,percent)
+-- VALUES("Ahad","Malegaon",21,"male",5000,'2026',85),
+-- ("aatif","nashik",22,"male",6000,'2021',88),
+-- ("kaif","mumbai",25,"male",5800,'2023',55),
+-- ("sana","manmad",19,"female",6200,'2024',87),
+-- ("naaz","dhule",20,"female",6500,'2025',78);
+-- SELECT * FROM student_management;
+
+-- DELETE FROM students
+-- WHERE Student_name = 'aatif';
+-- SELECT * FROM Students;
+-- INSERT INTO students(student_name,city,age,gender,fees,Admission_date,percent)
+-- VALUES("Ahad","Malegaon",21,"male",5000,'2026',85),
+-- ("aatif","nashik",22,"male",6000,'2021',88),
+-- ("kaif","mumbai",25,"male",5800,'2023',55),
+-- ("sana","manmad",19,"female",6200,'2024',87),
+-- ("naaz","dhule",20,"female",6500,'2025',78);
+-- SELECT * FROM Students;
+-- ALTER TABLE students
+-- MODIFY COLUMN Roll_No INT NOT NULL AFTER City;
+--  SELECT * FROM Students;
+-- ALTER TABLE Students
+-- MODIFY COLUMN Student_name VARCHAR(50) AFTER City;
+-- SELECT * FROM Students;
+-- ALTER TABLE students
+-- MODIFY COLUMN Roll_No INT NOT NULL AFTER City;
+-- Select * from students;
+-- ALTER TABLE Students
+-- MODIFY COLUMN City VARCHAR(10) AFTER Roll_No;
+-- SELECT * FROM Students;
+-- ALTER TABLE Students
+-- MODIFY COLUMN Percent INT FIRST;
+-- SELECT * FROM Students;
+-- ALTER TABLE students
+-- MODIFY COLUMN Percent INT AFTER Admission_date;
+-- SELECT * FROM Students;
+-- ALTER TABLE students
+-- ADD COLUMN Sr_No INT AUTO_INCREMENT UNIQUE FIRST;
+
+-- SELECT student_name AS name, Fees AS Course_Fees FROM Students;
+-- SELECT Roll_No, age, City FROM students;
+-- SELECT Roll_No AS ID, age AS Student_Age, City AS Location FROM students;
+/*USE Students;
+SHOW TABLES;
+*/SELECT * FROM Students;
+-- SELECT Roll_no AS ID, Student_name AS Nick, Age AS "Limit" FROM Students;
+-- USE School;
+ -- SELECT * FROM Students;	
+ -- SELECT Student_name AS Lerner, age, marks FROM Students; 
+ -- SHOW DATABASES;
+--  USE School;
+--  SELECT * FROM Students;
