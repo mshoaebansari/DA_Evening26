@@ -1,0 +1,43 @@
+-- DAY 3 
+
+-- SHOW DATABASES;
+USE STUDENT_MANAGEMENT;
+CREATE TABLE IF NOT EXISTS Students (
+Student_id int PRIMARY KEY AUTO_INCREMENT,
+Student_Name VARCHAR(50) NOT NULL,
+Age TINYINT,
+Dob DATE,
+GENDER VARCHAR(6) DEFAULT 'Male',
+CITY VARCHAR(25) DEFAULT 'Malegaon',
+Addmission_date DATE,
+Fees DECIMAL(10,2)
+);
+-- DESCRIBE Students ;
+CREATE TABLE IF NOT EXISTS Courses (
+Course_id INT PRIMARY KEY,
+Course_Name VARCHAR(50) NOT NULL,
+Course_fees INT DEFAULT 0
+);
+-- DESCRIBE Students ;
+-- DESCRIBE Courses;
+CREATE TABLE IF NOT EXISTS employees (
+Employee_Id INT PRIMARY KEY,
+Employee_Name VARCHAR (50) NOT NULL,
+Deartment VARCHAR(50) ,
+Salary DECIMAL(10,2),
+Joining_date DATE
+);
+-- describe employees;'
+CREATE TABLE IF NOT EXISTS Product (
+Product_Id INT PRIMARY KEY ,
+Product_Name VARCHAR (50) NOT NULL,
+Product_category VARCHAR(50) DEFAULT 'ELEC6TRIC'
+);
+SHOW DATABASES;
+USE library_db;
+CREATE TABLE IF NOT EXISTS books (
+book_id INT PRIMARY KEY,
+book_title VARCHAR(50),
+book_price DECIMAL(6,2)
+);
+DESCRIBE books

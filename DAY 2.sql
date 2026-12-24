@@ -1,0 +1,24 @@
+-- Day 2
+
+-- CREATE DATABASE IF NOT EXISTS Student_Management;
+-- USE Student_Management;
+-- SELECT DATABASE() AS Active_Database ;
+-- SHOW DATABASES;
+-- CREATE DATABASE Sales_Analysis;
+-- CREATE DATABASE Employee_Management;
+-- USE Sales_Analysis;
+-- SELECT DATABASE() AS Active_Database;
+-- SHOW DATABASES;
+-- CREATE DATABASE IF NOT EXISTS Ahad_Enterprises;
+-- USE Ahad_Enterprises;
+-- CREATE TABLE Sales_Record(
+-- MS_Sale decimal(10,2),
+-- HSD_Sale decimal(10,2) ,
+-- Power_Sale decimal(10,2),
+-- CNG_Sale decimal(10,2)
+-- );
+-- SELECT * FROM  Ahad_Enterprises.Sales_Record;
+-- CREATE DATABASE IF NOT EXISTS Library_db;
+-- USE Library_db;
+-- SELECT DATABASE() AS Active_database;
+SHOW DATABASES
