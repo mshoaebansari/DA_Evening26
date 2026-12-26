@@ -1,2 +1,32 @@
 -- DAY -01
-SELECT "This is a Greeting message" AS greeting;
+-- SELECT "This is a Greeting message" AS greeting;
+-- SELECT "Welcome To MySQL" AS MASSEGE;
+-- SELECT 100+200 AS Total, 425*100/500 AS percentege;
+-- SELECT VERSION() AS mysql_version, CURDATE() AS today;
+-- SELECT
+--     'Rahul' AS Name,
+--     20 AS Age,
+--     'Malegaon' AS City;
+-- SELECT
+--     5000 AS Amount,
+--     5000 * 18 / 100 AS Tax,
+--     5000 + (5000 * 18 / 100) AS Total;
+-- SELECT AVG(marks) AS Average
+-- FROM (
+--     SELECT 75 AS marks
+--     UNION ALL SELECT 80
+--     UNION ALL SELECT 92
+--     UNION ALL SELECT 68
+--     UNION ALL SELECT 85
+-- ) AS results;
+-- SELECT CURDATE() AS Current_Date,
+--        VERSION() AS MySQL_Version;
+-- SELECT
+--     12000 AS Amount,
+--     12000 * 15 / 100 AS Discount,
+--     12000 - (12000 * 15 / 100) AS Final_Price;
+-- SELECT 'My First Query' AS message;
+-- SELECT
+--     2000 AS Amount,
+--     2000 * 18 / 100 AS GST,
+--     2000 + (2000 * 18 / 100) AS Total;

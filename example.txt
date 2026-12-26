@@ -1,2 +1,0 @@
-# "This is example file"
-"this file is created for demo purpose"
